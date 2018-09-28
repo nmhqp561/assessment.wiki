@@ -6,4 +6,4 @@
 Chrome でした動作しません。
 
 ### 診断結果
-{[results](https://github.com/nmhqp561/assessment/wiki/%E8%A8%BA%E6%96%AD%E7%B5%90%E6%9E%9C)}(Results)
+{[こちら](https://github.com/nmhqp561/assessment/wiki/%E8%A8%BA%E6%96%AD%E7%B5%90%E6%9E%9C)}(Results)
